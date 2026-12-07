@@ -1,48 +1,55 @@
 # Licence de Filigo
 
-**Libre d'utilisation, sous réserve.**
+**Gratuit, au service du public. L'intelligence artificielle au service des humains.**
 
 Copyright (c) 2026 Anthony BELKACEM, entrepreneur individuel (EI)
 SIREN 539 825 547 - SIRET 539 825 547 00042
 Siège : 200 rue de la Croix Nivert, 75015 Paris
 Contact : apps@ohtna.fr
-Demandes de licence : licence@ohtna.fr
+Demandes d'autorisation : licence@ohtna.fr
 
 Le logiciel Filigo (code source, exécutables, interface, textes et éléments graphiques,
 ci-après « le Logiciel ») est la propriété d'Anthony BELKACEM EI (ci-après « le Propriétaire »).
 
-## 1. Droits accordés
+## Pourquoi Filigo
 
-Le Propriétaire autorise gratuitement toute **personne physique** (particulier) à :
+Les vols de données et les usurpations d'identité touchent beaucoup de monde. En tant que citoyen français, son auteur
+met Filigo à la disposition du public pour que chacun puisse marquer les copies de ses documents avant de les envoyer.
+L'outil a été créé avec une intelligence artificielle, accompagnée et dirigée par son auteur.
 
-- utiliser le Logiciel **à titre privé et non professionnel** ;
-- installer le Logiciel sur ses propres ordinateurs, à partir du **canal de téléchargement officiel**
-  désigné par le Propriétaire ;
-- lire le code source publié par le Propriétaire, notamment pour vérifier que le Logiciel ne transmet
-  aucune donnée ;
-- modifier le Logiciel **pour son seul usage personnel**, sans diffuser la version modifiée ;
-  la présente licence et la mention du Propriétaire sont conservées.
+## 1. Ce que vous pouvez faire
 
-Le code source est rendu visible pour permettre cette vérification. Cette visibilité ne fait pas du
-Logiciel un logiciel libre ou « open source » : seuls les droits ci-dessus sont accordés.
+Le Propriétaire autorise gratuitement **toute personne et toute organisation** (les grandes entreprises sur
+demande, voir ci-dessous) à :
 
-## 2. Interdictions
+- utiliser le Logiciel, pour tout usage conforme à la loi ;
+- l'installer sur ses ordinateurs à partir du **canal de téléchargement officiel** désigné par le Propriétaire ;
+- lire le code source publié, notamment pour vérifier que le Logiciel ne transmet aucune donnée ;
+- le modifier pour son propre usage, sans diffuser la version modifiée, en conservant la présente licence et la
+  mention du Propriétaire.
+
+Le Logiciel appartient à son Propriétaire. Le code source est rendu visible pour permettre cette vérification : cela
+n'en fait pas un logiciel libre ou « open source ».
+
+**Grandes entreprises.** Une entreprise de 250 salariés ou plus, ou dont le chiffre d'affaires annuel dépasse
+50 millions d'euros (en comptant le groupe auquel elle appartient), doit en faire la demande au Propriétaire
+(licence@ohtna.fr) et obtenir son accord écrit avant d'utiliser le Logiciel.
+
+## 2. Ce qui demande un accord
 
 Sans l'accord écrit et préalable du Propriétaire, il est interdit de :
 
+- utiliser le Logiciel au sein d'une grande entreprise (définie à l'article 1) ;
 - vendre ou louer le Logiciel, une copie ou une version modifiée ;
-- l'intégrer, même partiellement, à une offre payante (produit, abonnement, service, prestation,
-  installation ou assistance facturée) ;
-- le copier, le redistribuer, le republier ou le mettre en téléchargement en dehors du canal
-  officiel, même gratuitement ;
+- l'intégrer, même partiellement, à une offre payante (produit, abonnement, service, prestation, installation ou
+  assistance facturée) ;
+- le redistribuer, le republier ou le mettre en téléchargement en dehors du canal officiel (pour partager Filigo,
+  partagez le lien officiel) ;
 - diffuser une version modifiée, même gratuitement ;
 - réutiliser tout ou partie du code source dans un autre logiciel ;
-- l'utiliser dans un cadre professionnel ou par une personne morale (entreprise, administration,
-  association, établissement d'enseignement), même en interne ;
 - supprimer ou modifier les mentions de propriété, de licence et de contact.
 
-Toute demande de licence ou d'autorisation (usage professionnel, redistribution, partenariat,
-prestation) : licence@ohtna.fr. Questions générales : apps@ohtna.fr.
+Demandes d'autorisation : licence@ohtna.fr. Questions générales : apps@ohtna.fr.
 
 ## 3. Propriété intellectuelle
 

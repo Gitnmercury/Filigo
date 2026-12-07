@@ -2,46 +2,53 @@
 
 *Courtesy translation. The French text (LICENSE.md) prevails in case of difference.*
 
-**Free to use, with conditions.**
+**Free, in the service of the public. Artificial intelligence in the service of humans.**
 
 Copyright (c) 2026 Anthony BELKACEM, sole trader (entrepreneur individuel, EI)
 SIREN 539 825 547 - SIRET 539 825 547 00042
 Registered office: 200 rue de la Croix Nivert, 75015 Paris, France
 Contact: apps@ohtna.fr
-License requests: licence@ohtna.fr
+Authorisation requests: licence@ohtna.fr
 
 The software Filigo (source code, executables, interface, texts and graphic elements, hereinafter
 "the Software") is the property of Anthony BELKACEM EI (hereinafter "the Owner").
 
-## 1. Rights granted
+## Why Filigo
 
-The Owner grants any **natural person** (private individual), free of charge, the right to:
+Data theft and identity fraud affect many people. As a French citizen, its author makes Filigo available to the public
+so that anyone can mark the copies of their documents before sending them. The tool was created with an artificial
+intelligence, guided and directed by its author.
 
-- use the Software **for private, non-professional purposes**;
-- install the Software on their own computers, from the **official download channel** designated by the Owner;
-- read the source code published by the Owner, in particular to check that the Software transmits no data;
-- modify the Software **for their own personal use only**, without distributing the modified version; this license
-  and the Owner's notice are kept.
+## 1. What you may do
 
-The source code is made visible to allow this verification. This visibility does not make the Software free or "open
-source" software: only the rights above are granted.
+The Owner grants **any person and any organisation** (large companies on request, see below), free of charge, the right
+to:
 
-## 2. Prohibitions
+- use the Software, for any lawful purpose;
+- install it on their computers from the **official download channel** designated by the Owner;
+- read the published source code, in particular to check that the Software transmits no data;
+- modify it for their own use, without distributing the modified version, keeping this license and the Owner's notice.
+
+The Software belongs to its Owner. The source code is made visible to allow this verification: this does not make it
+free or "open source" software.
+
+**Large companies.** A company with 250 employees or more, or with annual turnover above 50 million euros (counting the
+group it belongs to), must apply to the Owner (licence@ohtna.fr) and obtain written consent before using the Software.
+
+## 2. What requires consent
 
 Without the prior written consent of the Owner, it is forbidden to:
 
+- use the Software within a large company (defined in article 1);
 - sell or rent the Software, a copy or a modified version;
-- include it, even partially, in a paid offer (product, subscription, service, benefit, billed installation or
-  support);
-- copy, redistribute, republish or make it available for download outside the official channel, even free of charge;
+- include it, even partially, in a paid offer (product, subscription, service, benefit, billed installation or support);
+- redistribute, republish or make it available for download outside the official channel (to share Filigo, share the
+  official link);
 - distribute a modified version, even free of charge;
 - reuse all or part of the source code in other software;
-- use it in a professional setting or by a legal entity (company, administration, association, educational
-  institution), even internally;
 - remove or alter the ownership, license and contact notices.
 
-Any license or authorisation request (professional use, redistribution, partnership, service): licence@ohtna.fr.
-General questions: apps@ohtna.fr.
+Authorisation requests: licence@ohtna.fr. General questions: apps@ohtna.fr.
 
 ## 3. Intellectual property
 

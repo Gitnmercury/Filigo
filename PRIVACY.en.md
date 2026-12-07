@@ -1,22 +1,22 @@
 # Privacy of Filigo
 
-**In short: your documents never leave your computer.** No account, no cloud, no telemetry, no advertising, no
+**In short: your documents are not sent anywhere.** No account, no cloud, no telemetry, no advertising, no
 automatic update.
 
 ## What the software sends over the Internet
 
-Nothing. At startup, the software cuts all network access inside its own program: even by mistake, it could not send
-anything. Its source code is visible so that anyone can check this.
+Nothing, apart from the version check you ask for (below). At startup, the software cuts network access for its own
+program.
 
-Two actions open another program, only when you click: the contact address (your email program) and, where relevant, a
-web page (your browser).
+When you click, and only then, the software may open another program: your email app (contact address), your browser
+(web page) or the file explorer (folder of the copies or of the images to attach).
 
 ## Updates: only if you ask
 
-The software never checks by itself whether a newer version exists. If you choose Help > Check for updates and answer
-"Yes" to the message shown, it connects to GitHub (api.github.com), and to nothing else, to read the number of the
+The software never checks by itself whether a newer version exists. If you choose Menu > Version (or Menu > Versions and license… >
+Check for updates), then "Check now", it connects to GitHub (api.github.com), and to nothing else, to read the number of the
 latest published version. It sends the name and version of the software, like any request to a website; GitHub sees
-your IP address. No document, name, recipient or history is sent. The connection is open for the time of this check,
+your IP address. No document, name or recipient is sent. The connection is open for the time of this check,
 then closed again.
 
 ## Word, OpenDocument and text files
@@ -30,11 +30,20 @@ neither Word nor LibreOffice.
 
 | File | Content | How to delete it |
 |---|---|---|
-| `.filigo.json` (home folder) | appearance settings: color, opacity, size, theme | delete the file |
-| `.filigo_historique.json` (home folder) | history: date, recipient, purpose and location of the copies | "Clear history" button in the pane, or delete the file |
+| `.filigo.json` (home folder) | appearance settings: color, opacity, size, theme, font, language | delete the file |
+| Windows registry, `HKCU\Software\Anthony BELKACEM EI\Filigo` | license acceptance and dates of the installed versions | uninstall and answer "Yes" to the question about settings |
 
-The watermark text is never saved in the settings. The history is readable only by you: `0600` permissions on Linux, access restricted to your Windows account on Windows. The temporary files
-of a conversion are deleted as soon as it is finished.
+The watermark text is never saved in the settings. Filigo keeps no history of your copies: the one written by earlier versions is erased at first launch.
+A converted Word or text document is kept
+as a PDF, without watermark, in your account's temporary folder for the session; it is deleted on closing. If the program is
+interrupted (crash, shutdown), what remains is deleted at its next start (after one day for leftovers of a version older than
+1.4.2.a). Images copied to be attached to a message are deleted at a later start, at least one hour afterwards.
+
+## Command line
+
+The command line follows the same rules as the window (no network, same temporary files). Note: your
+terminal may keep the commands you type in its own history, including recipient, purpose and file names. Clear it if
+needed.
 
 ## Watermarked copies
 
@@ -45,15 +54,16 @@ software's. Its suggested name is that of the original followed by `_filigrane`:
 A watermark makes fraudulent reuse of a copy harder and more visible; it cannot prevent it in every case. Keep your
 originals.
 
-## Contact us (Help › Contact us)
+## Contact us (Menu › Contact us)
 
 Filigo sends nothing by itself: the message is prepared in your mail program and you send it yourself. You can attach a short
 technical summary with no personal data: the Filigo version and, in ranges, your system (Windows 10, 11, Linux, Mac), memory, number
 of cores, screen width, language, theme and Word converter. It is written as a short code (for example `FG1-S2R4C3E3L1T2W1-V1.4.0`) and
-the window shows what it means before sending. A bug report can go without it; feedback cannot be sent without it, so that we can
-interpret it. What you type is passed to the publisher to handle your message, and for that only. If you type your address, it is also
-attached, **encrypted**, on the same line as the technical code: only the author can read it with their private key, and the window tells
-you before sending. Filigo never reads an address from anywhere else than this field (neither your Windows account nor your mail program).
+the window shows what it means before sending. A bug report attaches a readable
+report with it, shown in the window (versions, system, fonts, theme). A bug report can go without it; feedback cannot be sent without it, so that we can
+interpret it. What you type is passed to the publisher to handle your message, and for that only. If you type your address, it is written
+**in clear** in the message; if you attach the technical information, an encrypted copy also follows the code. The window tells you
+before sending. Filigo never reads an address from anywhere else than this field (neither your Windows account nor your mail program).
 
 ## Contact
 
