@@ -26,10 +26,10 @@ to:
 
 - use the Software, for any lawful purpose;
 - install it on their computers from the **official download channel** designated by the Owner;
-- read the published source code, in particular to check that the Software transmits no data;
+- read the source code shipped with the Linux package, in particular to check that the Software transmits no data;
 - modify it for their own use, without distributing the modified version, keeping this license and the Owner's notice.
 
-The Software belongs to its Owner. The source code is made visible to allow this verification: this does not make it
+The Software belongs to its Owner. That code is readable to allow this verification: this does not make it
 free or "open source" software.
 
 **Large companies.** A company with 250 employees or more, or with annual turnover above 50 million euros (counting the

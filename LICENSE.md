@@ -24,11 +24,11 @@ demande, voir ci-dessous) à :
 
 - utiliser le Logiciel, pour tout usage conforme à la loi ;
 - l'installer sur ses ordinateurs à partir du **canal de téléchargement officiel** désigné par le Propriétaire ;
-- lire le code source publié, notamment pour vérifier que le Logiciel ne transmet aucune donnée ;
+- lire le code source livré avec le paquet Linux, notamment pour vérifier que le Logiciel ne transmet aucune donnée ;
 - le modifier pour son propre usage, sans diffuser la version modifiée, en conservant la présente licence et la
   mention du Propriétaire.
 
-Le Logiciel appartient à son Propriétaire. Le code source est rendu visible pour permettre cette vérification : cela
+Le Logiciel appartient à son Propriétaire. Ce code est lisible pour permettre cette vérification : cela
 n'en fait pas un logiciel libre ou « open source ».
 
 **Grandes entreprises.** Une entreprise de 250 salariés ou plus, ou dont le chiffre d'affaires annuel dépasse
