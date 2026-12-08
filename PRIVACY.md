@@ -23,8 +23,9 @@ temps de cette vérification, puis refermée.
 
 Pour ces fichiers, le logiciel demande à Microsoft Word ou à LibreOffice, s'ils sont installés sur votre ordinateur,
 de les convertir en PDF. Cette conversion se fait sur votre ordinateur. Word et LibreOffice sont des programmes
-séparés, soumis à leurs propres réglages : selon ceux-ci, ils peuvent par exemple charger une image liée à un
-document depuis Internet. Les PDF et les photos n'utilisent ni Word ni LibreOffice.
+séparés, soumis à leurs propres réglages. Avant de leur confier un document, le logiciel retire d'une copie les liens
+vers l'extérieur qu'il reconnaît (modèle joint, image liée) ou refuse le document ; cette précaution ne peut pas
+garantir qu'ils n'appelleront jamais Internet. Les PDF et les photos n'utilisent ni Word ni LibreOffice.
 
 ## Ce qui est enregistré sur votre ordinateur
 

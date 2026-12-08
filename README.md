@@ -21,7 +21,7 @@ Dans la **[dernière version](../../releases/latest)** :
 | Système | Fichier | Installation |
 |---|---|---|
 | Windows 10 / 11 | `install_filigo.exe` | double-clic, sans droit administrateur |
-| Debian 12+, Ubuntu 24.04+ (64 bits) | `filigo_1.5.0.b_amd64.deb` | `sudo apt install ./filigo_1.5.0.b_amd64.deb` |
+| Debian 12+, Ubuntu 24.04+ (64 bits) | `filigo_1.5.0.c_amd64.deb` | `sudo apt install ./filigo_1.5.0.c_amd64.deb` |
 
 L'empreinte SHA-256 de chaque fichier figure dans les notes de la version.
 
@@ -31,7 +31,7 @@ L'empreinte SHA-256 de chaque fichier figure dans les notes de la version.
 
 ## En trois gestes
 
-**1. Ouvrez un document** : PDF, photo, Word ou texte (Word et texte demandent Microsoft Word ou LibreOffice).
+**1. Ouvrez un document** : PDF, photo, Word (.docx), OpenDocument ou texte (Word et texte demandent Microsoft Word ou LibreOffice).
 L'original n'est jamais modifié.
 
 ![Écran d'accueil](captures/01-accueil.png)

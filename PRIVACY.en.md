@@ -22,8 +22,9 @@ then closed again.
 ## Word, OpenDocument and text files
 
 For these files, the software asks Microsoft Word or LibreOffice, if installed on your computer, to convert them to
-PDF. This conversion happens on your computer. Word and LibreOffice are separate programs with their own settings:
-depending on these, they may for instance load an image linked in a document from the Internet. PDFs and photos use
+PDF. This conversion happens on your computer. Word and LibreOffice are separate programs with their own settings. Before handing them a document, the software removes from a copy the
+outside links it recognises (attached template, linked image) or refuses the document; this precaution cannot
+guarantee that they will never call the Internet. PDFs and photos use
 neither Word nor LibreOffice.
 
 ## What is stored on your computer
