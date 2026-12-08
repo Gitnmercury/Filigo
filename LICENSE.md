@@ -1,4 +1,4 @@
-# Licence de Filigo
+# Licence de Philippine
 
 **Gratuit, au service du public. L'intelligence artificielle au service des humains.**
 
@@ -8,13 +8,13 @@ Siège : 200 rue de la Croix Nivert, 75015 Paris
 Contact : apps@ohtna.fr
 Demandes d'autorisation : licence@ohtna.fr
 
-Le logiciel Filigo (code source, exécutables, interface, textes et éléments graphiques,
+Le logiciel Philippine (code source, exécutables, interface, textes et éléments graphiques,
 ci-après « le Logiciel ») est la propriété d'Anthony BELKACEM EI (ci-après « le Propriétaire »).
 
-## Pourquoi Filigo
+## Pourquoi Philippine
 
 Les vols de données et les usurpations d'identité touchent beaucoup de monde. En tant que citoyen français, son auteur
-met Filigo à la disposition du public pour que chacun puisse marquer les copies de ses documents avant de les envoyer.
+met Philippine à la disposition du public pour que chacun puisse marquer les copies de ses documents avant de les envoyer.
 L'outil a été créé avec une intelligence artificielle, accompagnée et dirigée par son auteur.
 
 ## 1. Ce que vous pouvez faire
@@ -43,7 +43,7 @@ Sans l'accord écrit et préalable du Propriétaire, il est interdit de :
 - vendre ou louer le Logiciel, une copie ou une version modifiée ;
 - l'intégrer, même partiellement, à une offre payante (produit, abonnement, service, prestation, installation ou
   assistance facturée) ;
-- le redistribuer, le republier ou le mettre en téléchargement en dehors du canal officiel (pour partager Filigo,
+- le redistribuer, le republier ou le mettre en téléchargement en dehors du canal officiel (pour partager Philippine,
   partagez le lien officiel) ;
 - diffuser une version modifiée, même gratuitement ;
 - réutiliser tout ou partie du code source dans un autre logiciel ;

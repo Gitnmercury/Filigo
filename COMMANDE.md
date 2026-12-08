@@ -1,10 +1,10 @@
-# Filigo en ligne de commande
+# Philippine en ligne de commande
 
 Même moteur et mêmes protections que la fenêtre : aucun réseau, l'original n'est jamais modifié, aucun fichier existant
 n'est remplacé.
 
-- **Windows** : `filigo-cli.exe`, dans le dossier d'installation (par défaut `%LOCALAPPDATA%\Programs\Filigo`).
-- **Linux** (`.deb`) : `filigo`. Avec au moins une option, c'est la ligne de commande ; avec des fichiers seuls, la
+- **Windows** : `philippine-cli.exe`, dans le dossier d'installation (par défaut `%LOCALAPPDATA%\Programs\Philippine`).
+- **Linux** (`.deb`) : `philippine`. Avec au moins une option, c'est la ligne de commande ; avec des fichiers seuls, la
   fenêtre s'ouvre.
 
 ## Exemples
@@ -12,14 +12,14 @@ n'est remplacé.
 Windows (PowerShell) :
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\Filigo\filigo-cli.exe" carte.jpg -d "Agence Exemple" -m "dossier de location"
+& "$env:LOCALAPPDATA\Programs\Philippine\philippine-cli.exe" carte.jpg -d "Agence Exemple" -m "dossier de location"
 ```
 
 Linux :
 
 ```sh
-filigo fiche1.pdf fiche2.pdf -d "Banque Exemple" -m "demande de crédit" -o copies/
-filigo contrat.docx -t "Spécimen - ne pas diffuser" --couleur rouge --opacite 40
+philippine fiche1.pdf fiche2.pdf -d "Banque Exemple" -m "demande de crédit" -o copies/
+philippine contrat.docx -t "Spécimen - ne pas diffuser" --couleur rouge --opacite 40
 ```
 
 Chaque copie écrite est affichée, une par ligne, sur la sortie standard ; les messages vont sur la sortie d'erreur.
@@ -61,5 +61,5 @@ Sans `-o`, ou avec un dossier, un nom déjà pris reçoit `_1`, `_2`…
 - Pas de zones masquées en ligne de commande : sans aperçu, on ne peut pas vérifier qu'elles tombent au bon endroit.
   Utilisez la fenêtre.
 - La réunion de plusieurs documents différents en un seul PDF se fait dans la fenêtre.
-- La commande n'ajoute pas Filigo au `PATH` de Windows.
+- La commande n'ajoute pas Philippine au `PATH` de Windows.
 - Votre terminal peut garder les commandes tapées (destinataire, motif, noms de fichiers).

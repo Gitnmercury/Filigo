@@ -1,4 +1,4 @@
-# Privacy of Filigo
+# Privacy of Philippine
 
 **In short: your documents are not sent anywhere.** No account, no cloud, no telemetry, no advertising, no
 automatic update.
@@ -31,10 +31,10 @@ neither Word nor LibreOffice.
 
 | File | Content | How to delete it |
 |---|---|---|
-| `.filigo.json` (home folder) | appearance settings: color, opacity, size, theme, font, language | delete the file |
-| Windows registry, `HKCU\Software\Anthony BELKACEM EI\Filigo` | license acceptance and dates of the installed versions | uninstall and answer "Yes" to the question about settings |
+| `.philippine.json` (home folder) | appearance settings: color, opacity, size, theme, font, language | delete the file |
+| Windows registry, `HKCU\Software\Anthony BELKACEM EI\Philippine` | license acceptance and dates of the installed versions | uninstall and answer "Yes" to the question about settings |
 
-The watermark text is never saved in the settings. Filigo keeps no history of your copies: the one written by earlier versions is erased at first launch.
+The watermark text is never saved in the settings. Philippine keeps no history of your copies: the one written by earlier versions is erased at first launch.
 A converted Word or text document is kept
 as a PDF, without watermark, in your account's temporary folder for the session; it is deleted on closing. If the program is
 interrupted (crash, shutdown), what remains is deleted at its next start (after one day for leftovers of a version older than
@@ -57,14 +57,14 @@ originals.
 
 ## Contact us (Menu › Contact us)
 
-Filigo sends nothing by itself: the message is prepared in your mail program and you send it yourself. You can attach a short
-technical summary with no personal data: the Filigo version and, in ranges, your system (Windows 10, 11, Linux, Mac), memory, number
+Philippine sends nothing by itself: the message is prepared in your mail program and you send it yourself. You can attach a short
+technical summary with no personal data: the Philippine version and, in ranges, your system (Windows 10, 11, Linux, Mac), memory, number
 of cores, screen width, language, theme and Word converter. It is written as a short code (for example `FG1-S2R4C3E3L1T2W1-V1.4.0`) and
 the window shows what it means before sending. A bug report attaches a readable
 report with it, shown in the window (versions, system, fonts, theme). A bug report can go without it; feedback cannot be sent without it, so that we can
 interpret it. What you type is passed to the publisher to handle your message, and for that only. If you type your address, it is written
 **in clear** in the message; if you attach the technical information, an encrypted copy also follows the code. The window tells you
-before sending. Filigo never reads an address from anywhere else than this field (neither your Windows account nor your mail program).
+before sending. Philippine never reads an address from anywhere else than this field (neither your Windows account nor your mail program).
 
 ## Contact
 

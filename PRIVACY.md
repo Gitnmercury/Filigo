@@ -1,4 +1,4 @@
-# Confidentialité de Filigo
+# Confidentialité de Philippine
 
 **En bref : vos documents ne sont envoyés nulle part.** Pas de compte, pas de cloud, pas de télémétrie, pas
 de publicité, pas de mise à jour automatique.
@@ -31,10 +31,10 @@ garantir qu'ils n'appelleront jamais Internet. Les PDF et les photos n'utilisent
 
 | Fichier | Contenu | Comment l'effacer |
 |---|---|---|
-| `.filigo.json` (dossier personnel) | réglages d'apparence : couleur, opacité, taille, thème, police, langue | supprimer le fichier |
-| registre Windows, `HKCU\Software\Anthony BELKACEM EI\Filigo` | acceptation de la licence et dates des versions installées | désinstaller en répondant « Oui » à la question sur les réglages |
+| `.philippine.json` (dossier personnel) | réglages d'apparence : couleur, opacité, taille, thème, police, langue | supprimer le fichier |
+| registre Windows, `HKCU\Software\Anthony BELKACEM EI\Philippine` | acceptation de la licence et dates des versions installées | désinstaller en répondant « Oui » à la question sur les réglages |
 
-Le texte du filigrane n'est jamais enregistré dans les réglages. Filigo ne garde aucun historique de vos copies : celui des versions précédentes est effacé au premier lancement.
+Le texte du filigrane n'est jamais enregistré dans les réglages. Philippine ne garde aucun historique de vos copies : celui des versions précédentes est effacé au premier lancement.
 Un document Word ou texte converti est gardé en PDF, sans filigrane, dans le dossier temporaire de votre compte pendant la
 session ; il est supprimé à la fermeture. Si le logiciel est interrompu (panne, arrêt de l'ordinateur), le reste est
 supprimé à son prochain démarrage (au bout d'un jour pour les restes d'une version antérieure à la 1.4.2.a). Les images
@@ -58,14 +58,14 @@ dans tous les cas. Gardez vos originaux.
 
 ## Contactez-nous (Menu › Contactez-nous)
 
-Filigo n'envoie rien lui-même : le message est préparé dans votre messagerie et c'est vous qui l'envoyez. Vous pouvez y joindre
-un court relevé technique, sans aucune donnée personnelle : la version de Filigo et, par tranches, votre système (Windows 10, 11,
+Philippine n'envoie rien lui-même : le message est préparé dans votre messagerie et c'est vous qui l'envoyez. Vous pouvez y joindre
+un court relevé technique, sans aucune donnée personnelle : la version de Philippine et, par tranches, votre système (Windows 10, 11,
 Linux, Mac), la mémoire vive, le nombre de cœurs, la largeur d'écran, la langue, le thème et le convertisseur Word. Il est écrit sous
 forme d'un code court (par exemple `FG1-S2R4C3E3L1T2W1-V1.4.0`) et la fenêtre vous montre ce qu'il veut dire avant l'envoi. Un signalement
 de bogue y joint un rapport lisible, affiché dans la fenêtre (versions, système, polices, thème,
 sans contenu personnel). Un signalement de bogue peut s'en passer ; un avis ne peut pas être envoyé sans lui, pour que nous puissions l'interpréter. Ce que vous saisissez
 est transmis à l'éditeur pour traiter votre retour, et pour cela seulement. Si vous saisissez votre adresse, elle est écrite **en clair** dans le message ; si vous joignez les informations
-techniques, une copie chiffrée suit aussi le code. La fenêtre vous le dit avant l'envoi. Filigo ne
+techniques, une copie chiffrée suit aussi le code. La fenêtre vous le dit avant l'envoi. Philippine ne
 lit jamais d'adresse ailleurs que dans ce champ (ni compte Windows, ni messagerie).
 
 ## Contact

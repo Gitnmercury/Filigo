@@ -1,4 +1,4 @@
-# License of Filigo
+# License of Philippine
 
 *Courtesy translation. The French text (LICENSE.md) prevails in case of difference.*
 
@@ -10,12 +10,12 @@ Registered office: 200 rue de la Croix Nivert, 75015 Paris, France
 Contact: apps@ohtna.fr
 Authorisation requests: licence@ohtna.fr
 
-The software Filigo (source code, executables, interface, texts and graphic elements, hereinafter
+The software Philippine (source code, executables, interface, texts and graphic elements, hereinafter
 "the Software") is the property of Anthony BELKACEM EI (hereinafter "the Owner").
 
-## Why Filigo
+## Why Philippine
 
-Data theft and identity fraud affect many people. As a French citizen, its author makes Filigo available to the public
+Data theft and identity fraud affect many people. As a French citizen, its author makes Philippine available to the public
 so that anyone can mark the copies of their documents before sending them. The tool was created with an artificial
 intelligence, guided and directed by its author.
 
@@ -42,7 +42,7 @@ Without the prior written consent of the Owner, it is forbidden to:
 - use the Software within a large company (defined in article 1);
 - sell or rent the Software, a copy or a modified version;
 - include it, even partially, in a paid offer (product, subscription, service, benefit, billed installation or support);
-- redistribute, republish or make it available for download outside the official channel (to share Filigo, share the
+- redistribute, republish or make it available for download outside the official channel (to share Philippine, share the
   official link);
 - distribute a modified version, even free of charge;
 - reuse all or part of the source code in other software;

@@ -1,15 +1,15 @@
-<p align="center"><img src="captures/icone.png" width="96" height="96" alt="La chouette de Filigo"></p>
+<p align="center"><img src="captures/icone.png" width="96" height="96" alt="La chouette de Philippine"></p>
 
-<h1 align="center">Filigo</h1>
+<h1 align="center">Philippine</h1>
 
-<p align="center"><b>Marquez vos justificatifs avant de les envoyer.</b></p>
+<p align="center"><b>Philippine, la marque fine.</b><br>Marquez vos justificatifs avant de les envoyer.</p>
 
-Fiche de paie, justificatif de domicile, pièce d'identité : une copie envoyée peut être réutilisée. Filigo écrit en
+Fiche de paie, justificatif de domicile, pièce d'identité : une copie envoyée peut être réutilisée. Philippine écrit en
 travers de chaque page **à qui** elle est remise, **pour quoi** et **quand**.
 
 Gratuit. Sans compte, sans cloud, sans télémétrie. Windows 10 / 11 et Linux. En français et en anglais.
 
-*English: Filigo writes the recipient, the purpose and the date across every page of your document copies before you send
+*English: Philippine, the fine mark. It writes the recipient, the purpose and the date across every page of your document copies before you send
 them. Free, offline, for Windows and Linux; the interface follows your system language.*
 
 ![L'original, inchangé, et la copie à envoyer](captures/04-copie.png)
@@ -20,13 +20,13 @@ Dans la **[dernière version](../../releases/latest)** :
 
 | Système | Fichier | Installation |
 |---|---|---|
-| Windows 10 / 11 | `install_filigo.exe` | double-clic, sans droit administrateur |
-| Debian 12+, Ubuntu 24.04+ (64 bits) | `filigo_1.5.0.c_amd64.deb` | `sudo apt install ./filigo_1.5.0.c_amd64.deb` |
+| Windows 10 / 11 | `install_philippine.exe` | double-clic, sans droit administrateur |
+| Debian 12+, Ubuntu 24.04+ (64 bits) | `philippine_1.6.0_amd64.deb` | `sudo apt install ./philippine_1.6.0_amd64.deb` |
 
 L'empreinte SHA-256 de chaque fichier figure dans les notes de la version.
 
 > **Windows peut afficher « Windows a protégé votre PC ».** L'installeur est signé avec un certificat auto-signé, que Windows
-> ne reconnaît pas. Vérifiez l'empreinte (PowerShell : `Get-FileHash .\install_filigo.exe`) ; si elle correspond :
+> ne reconnaît pas. Vérifiez l'empreinte (PowerShell : `Get-FileHash .\install_philippine.exe`) ; si elle correspond :
 > « Informations complémentaires », puis « Exécuter quand même ».
 
 ## En trois gestes
@@ -52,7 +52,7 @@ L'original n'est jamais modifié.
 - Informations cachées de l'original (position GPS, appareil, auteur, titre) retirées de la copie.
 - Thème clair ou sombre, polices pensées pour la lisibilité (dont une pour la dyslexie), trois tailles de texte.
 - Guide de survie numérique : qui prévenir en cas de vol de documents ou d'usurpation d'identité.
-- [Ligne de commande](COMMANDE.md) et installation silencieuse (`install_filigo.exe --silent`, qui vaut acceptation de la licence).
+- [Ligne de commande](COMMANDE.md) et installation silencieuse (`install_philippine.exe --silent`, qui vaut acceptation de la licence).
 
 | ![Le menu](captures/05-menu.png) | ![Le thème sombre](captures/06-theme-sombre.png) |
 |---|---|
@@ -71,10 +71,10 @@ GitHub le numéro de la dernière version. Détails : [confidentialité](PRIVACY
 
 Gratuit. Les grandes entreprises (250 salariés ou plus, ou plus de 50 M€ de
 chiffre d'affaires, groupe compris) demandent un accord avant de l'utiliser. Vente et redistribution interdites sans
-accord écrit ; pour partager Filigo, partagez ce lien. Ce n'est pas un logiciel « open source ».
+accord écrit ; pour partager Philippine, partagez ce lien. Ce n'est pas un logiciel « open source ».
 [Texte complet](LICENSE.md) · [English](LICENSE.en.md) · [composants tiers](THIRD-PARTY-NOTICES.md)
 
-Anciens noms : MarqueTaPage, « Filigrane mes documents ». L'installeur remplace l'ancienne version, réglages conservés.
+Anciens noms : Filigo, MarqueTaPage, « Filigrane mes documents ». L'installeur remplace l'ancienne version, réglages conservés.
 
 ---
 
